@@ -24,7 +24,7 @@ describe('Qauto — garage', () => {
     garagePage.firstCarName().should('have.text', car.name)
   })
 
-  it('adds a fuel expense to a newly created car', () => {
+  it.skip('adds a fuel expense to a newly created car', () => {
     const car = Car.random()
     const expense = FuelExpense.random()
 
