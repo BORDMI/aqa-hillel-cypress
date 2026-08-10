@@ -37,7 +37,6 @@ describe('Qauto — garage', () => {
     fuelExpenseModal.submit()
     fuelExpenseModal.shouldBeClosed()
 
-    expensesPage.open()
     expensesPage.shouldBeOpen()
     expensesPage.shouldHaveExpense(expense)
   })

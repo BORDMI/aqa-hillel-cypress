@@ -22,7 +22,9 @@ class FuelExpenseModal {
   }
 
   typeMileage(mileage) {
+    elements.mileage().should('not.have.value', '')
     elements.mileage().clear().type(String(mileage))
+    elements.mileage().should('have.value', String(mileage))
     return this
   }
 
