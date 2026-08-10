@@ -12,6 +12,7 @@
     "cy:open:qauto2": "cypress open --browser chrome --config-file cypress.qauto2.config.js",
     "cy:run:qauto": "cypress run --browser chrome --config-file cypress.qauto.config.js",
     "cy:run:qauto2": "cypress run --browser chrome --config-file cypress.qauto2.config.js",
+    "cy:run:ci": "cypress run --browser chrome --config-file cypress.qauto.config.js --spec 'cypress/e2e/qauto/**/*.cy.js'",
     "lint": "eslint cypress/"
   },
   "devDependencies": {
